@@ -1,0 +1,37 @@
+{
+  "dependencies": {
+    "@remotion/cli": "4.0.550",
+    "gsap": "3.15.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "three": "0.187.0"
+  },
+  "description": "فيديو تجريبي قصير عن تركيب الطاقة الشمسية — Remotion + GSAP + Three.js",
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3"
+  },
+  "name": "remotion-solar",
+  "private": true,
+  "scripts": {
+    "compositions": "remotion compositions src/index.ts",
+    "render": "remotion render src/index.ts SolarInstall out/solar-install.mp4 --codec=h264 --concurrency=1 --gl=swangle",
+    "render:long": "remotion render src/index.ts SolarInstallLong out/solar-install-long.mp4 --codec=h264 --concurrency=1 --gl=swangle",
+    "render:vertical": "remotion render src/index.ts SolarInstallVertical out/solar-install-vertical.mp4 --codec=h264 --concurrency=1 --gl=swangle",
+    "render:inverter": "remotion render src/index.ts SolarInverterVertical out/solar-inverter-vertical.mp4 --codec=h264 --concurrency=1 --gl=swangle",
+    "still": "remotion still src/index.ts SolarInstall out/still.png --frame=120 --gl=swangle",
+    "studio": "remotion studio src/index.ts",
+    "render:tanger-med": "remotion render src/index.ts TangerMedVertical out/tanger-med-vertical.mp4 --codec=h264 --concurrency=1 --gl=swangle",
+    "render:noor": "remotion render src/index.ts NoorVertical out/noor-ouarzazate-vertical.mp4 --codec=h264 --concurrency=1 --gl=swangle",
+    "render:tanger-med-v2": "remotion render src/index.ts TangerMedVerticalV2 out/tanger-med-vertical-v2.mp4 --codec=h264 --concurrency=1 --gl=swangle",
+    "render:tanger-sample-photos": "remotion render src/index.ts TangerSamplePhotos out/tanger-sample-photos.mp4 --codec=h264 --concurrency=1 --gl=swangle",
+    "render:tanger-sample-2d": "remotion render src/index.ts TangerSample2D out/tanger-sample-2d.mp4 --codec=h264 --concurrency=1 --gl=swangle",
+    "render:tanger-sample-generated": "remotion render src/index.ts TangerSampleGenerated out/tanger-sample-generated-images.mp4 --codec=h264 --concurrency=1 --gl=swangle",
+    "render:tanger-sample-animation": "remotion render src/index.ts TangerSampleAnimation out/tanger-sample-animation.mp4 --codec=h264 --concurrency=1 --gl=swangle",
+    "render:tanger-sample-lowpoly": "remotion render src/index.ts TangerSampleLowpoly out/tanger-sample-lowpoly.mp4 --codec=h264 --concurrency=1 --gl=swangle",
+    "render:tanger-med-lowpoly-full": "remotion render src/index.ts TangerMedLowpolyFull out/tanger-med-lowpoly-full.mp4 --codec=h264 --concurrency=1 --gl=swangle"
+  },
+  "version": "1.0.0"
+}
